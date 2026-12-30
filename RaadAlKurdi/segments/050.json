@@ -202,86 +202,86 @@
     {
       "label": "ayah_32",
       "start": 336.32,
-      "end": 347.68,
-      "duration": 11.36
+      "end": 342.51,
+      "duration": 6.19
     },
     {
       "label": "ayah_33",
-      "start": 347.68,
-      "end": 365.9,
-      "duration": 18.22
+      "start": 342.51,
+      "end": 350.74,
+      "duration": 8.23
     },
     {
       "label": "ayah_34",
-      "start": 365.9,
-      "end": 369.82,
-      "duration": 3.92
+      "start": 350.74,
+      "end": 357.9,
+      "duration": 7.16
     },
     {
       "label": "ayah_35",
-      "start": 369.82,
-      "end": 380.97,
-      "duration": 11.15
+      "start": 357.9,
+      "end": 365.93,
+      "duration": 8.03
     },
     {
       "label": "ayah_36",
-      "start": 380.97,
-      "end": 397.93,
-      "duration": 16.96
+      "start": 365.93,
+      "end": 380.82,
+      "duration": 14.89
     },
     {
       "label": "ayah_37",
-      "start": 397.93,
-      "end": 414.11,
-      "duration": 16.18
+      "start": 380.82,
+      "end": 391.65,
+      "duration": 10.83
     },
     {
       "label": "ayah_38",
-      "start": 414.11,
-      "end": 430.29,
-      "duration": 16.18
+      "start": 391.65,
+      "end": 408.51,
+      "duration": 16.86
     },
     {
       "label": "ayah_39",
-      "start": 430.29,
-      "end": 449.88,
-      "duration": 19.59
+      "start": 408.51,
+      "end": 418.88,
+      "duration": 10.37
     },
     {
       "label": "ayah_40",
-      "start": 449.88,
-      "end": 454.95,
-      "duration": 5.07
+      "start": 418.88,
+      "end": 425.78,
+      "duration": 6.9
     },
     {
       "label": "ayah_41",
-      "start": 454.95,
-      "end": 467.46,
-      "duration": 12.51
+      "start": 425.78,
+      "end": 434.36,
+      "duration": 8.58
     },
     {
       "label": "ayah_42",
-      "start": 467.46,
-      "end": 485.11,
-      "duration": 17.65
+      "start": 434.36,
+      "end": 442.04,
+      "duration": 7.68
     },
     {
       "label": "ayah_43",
-      "start": 485.11,
-      "end": 485.66,
-      "duration": 0.55
+      "start": 442.04,
+      "end": 449.9,
+      "duration": 7.86
     },
     {
       "label": "ayah_44",
-      "start": 485.66,
-      "end": 486.15,
-      "duration": 0.49
+      "start": 449.9,
+      "end": 460.24,
+      "duration": 10.34
     },
     {
       "label": "ayah_45",
-      "start": 486.15,
+      "start": 460.24,
       "end": 486.69,
-      "duration": 0.54
+      "duration": 26.45
     }
   ]
 }

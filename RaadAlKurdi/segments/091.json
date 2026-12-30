@@ -10,86 +10,86 @@
     {
       "label": "bismillah",
       "start": 0.0,
-      "end": 3.12,
-      "duration": 3.12
+      "end": 3.53,
+      "duration": 3.53
     },
     {
       "label": "ayah_1",
-      "start": 3.12,
-      "end": 28.46,
-      "duration": 25.34
+      "start": 3.53,
+      "end": 6.29,
+      "duration": 2.76
     },
     {
       "label": "ayah_2",
-      "start": 28.46,
-      "end": 29.62,
-      "duration": 1.16
+      "start": 6.29,
+      "end": 9.53,
+      "duration": 3.24
     },
     {
       "label": "ayah_3",
-      "start": 29.62,
-      "end": 30.66,
-      "duration": 1.04
+      "start": 9.53,
+      "end": 17.57,
+      "duration": 8.04
     },
     {
       "label": "ayah_4",
-      "start": 30.66,
-      "end": 32.56,
-      "duration": 1.9
+      "start": 17.57,
+      "end": 21.05,
+      "duration": 3.48
     },
     {
       "label": "ayah_5",
-      "start": 32.56,
-      "end": 36.86,
-      "duration": 4.3
+      "start": 21.05,
+      "end": 28.6,
+      "duration": 7.55
     },
     {
       "label": "ayah_6",
-      "start": 36.86,
-      "end": 39.02,
-      "duration": 2.16
+      "start": 28.6,
+      "end": 31.95,
+      "duration": 3.35
     },
     {
       "label": "ayah_7",
-      "start": 39.02,
+      "start": 31.95,
       "end": 39.64,
-      "duration": 0.62
+      "duration": 7.69
     },
     {
       "label": "ayah_8",
       "start": 39.64,
-      "end": 46.01,
-      "duration": 6.37
+      "end": 46.31,
+      "duration": 6.67
     },
     {
       "label": "ayah_9",
-      "start": 46.01,
-      "end": 49.58,
-      "duration": 3.57
+      "start": 46.31,
+      "end": 50.67,
+      "duration": 4.36
     },
     {
       "label": "ayah_10",
-      "start": 49.58,
+      "start": 50.67,
       "end": 58.78,
-      "duration": 9.2
+      "duration": 8.11
     },
     {
       "label": "ayah_11",
       "start": 58.78,
-      "end": 60.74,
-      "duration": 1.96
+      "end": 64.07,
+      "duration": 5.29
     },
     {
       "label": "ayah_12",
-      "start": 60.74,
-      "end": 71.73,
-      "duration": 10.99
+      "start": 64.07,
+      "end": 72.09,
+      "duration": 8.02
     },
     {
       "label": "ayah_13",
-      "start": 71.73,
+      "start": 72.09,
       "end": 81.55,
-      "duration": 9.82
+      "duration": 9.46
     },
     {
       "label": "ayah_14",

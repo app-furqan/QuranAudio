@@ -10,56 +10,56 @@
     {
       "label": "bismillah",
       "start": 0.0,
-      "end": 3.12,
-      "duration": 3.12
+      "end": 4.64,
+      "duration": 4.64
     },
     {
       "label": "ayah_1",
-      "start": 3.12,
-      "end": 30.57,
-      "duration": 27.45
+      "start": 4.64,
+      "end": 5.91,
+      "duration": 1.27
     },
     {
       "label": "ayah_2",
-      "start": 30.57,
-      "end": 33.32,
-      "duration": 2.75
+      "start": 5.91,
+      "end": 10.43,
+      "duration": 4.52
     },
     {
       "label": "ayah_3",
-      "start": 33.32,
-      "end": 36.09,
-      "duration": 2.77
+      "start": 10.43,
+      "end": 13.81,
+      "duration": 3.38
     },
     {
       "label": "ayah_4",
-      "start": 36.09,
-      "end": 37.09,
-      "duration": 1.0
+      "start": 13.81,
+      "end": 17.4,
+      "duration": 3.59
     },
     {
       "label": "ayah_5",
-      "start": 37.09,
-      "end": 38.27,
-      "duration": 1.18
+      "start": 17.4,
+      "end": 22.9,
+      "duration": 5.5
     },
     {
       "label": "ayah_6",
-      "start": 38.27,
-      "end": 39.27,
-      "duration": 1.0
+      "start": 22.9,
+      "end": 30.75,
+      "duration": 7.85
     },
     {
       "label": "ayah_7",
-      "start": 39.27,
-      "end": 40.22,
-      "duration": 0.95
+      "start": 30.75,
+      "end": 36.27,
+      "duration": 5.52
     },
     {
       "label": "ayah_8",
-      "start": 40.22,
+      "start": 36.27,
       "end": 43.28,
-      "duration": 3.06
+      "duration": 7.01
     },
     {
       "label": "ayah_9",
@@ -178,20 +178,20 @@
     {
       "label": "ayah_28",
       "start": 226.05,
-      "end": 234.42,
-      "duration": 8.37
+      "end": 234.78,
+      "duration": 8.73
     },
     {
       "label": "ayah_29",
-      "start": 234.42,
-      "end": 238.68,
-      "duration": 4.26
+      "start": 234.78,
+      "end": 238.09,
+      "duration": 3.31
     },
     {
       "label": "ayah_30",
-      "start": 238.68,
+      "start": 238.09,
       "end": 244.46,
-      "duration": 5.78
+      "duration": 6.37
     }
   ]
 }

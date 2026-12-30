@@ -10,14 +10,14 @@
     {
       "label": "bismillah",
       "start": 0.0,
-      "end": 6.03,
-      "duration": 6.03
+      "end": 8.88,
+      "duration": 8.88
     },
     {
       "label": "ayah_1",
-      "start": 6.03,
+      "start": 8.88,
       "end": 14.11,
-      "duration": 8.08
+      "duration": 5.23
     },
     {
       "label": "ayah_2",
@@ -256,20 +256,20 @@
     {
       "label": "ayah_41",
       "start": 296.14,
-      "end": 301.82,
-      "duration": 5.68
+      "end": 298.29,
+      "duration": 2.15
     },
     {
       "label": "ayah_42",
-      "start": 301.82,
-      "end": 303.34,
-      "duration": 1.52
+      "start": 298.29,
+      "end": 301.78,
+      "duration": 3.49
     },
     {
       "label": "ayah_43",
-      "start": 303.34,
+      "start": 301.78,
       "end": 307.76,
-      "duration": 4.42
+      "duration": 5.98
     },
     {
       "label": "ayah_44",
@@ -286,14 +286,14 @@
     {
       "label": "ayah_46",
       "start": 321.48,
-      "end": 326.53,
-      "duration": 5.05
+      "end": 326.09,
+      "duration": 4.61
     },
     {
       "label": "ayah_47",
-      "start": 326.53,
+      "start": 326.09,
       "end": 332.2,
-      "duration": 5.67
+      "duration": 6.11
     },
     {
       "label": "ayah_48",

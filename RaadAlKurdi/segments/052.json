@@ -10,62 +10,62 @@
     {
       "label": "bismillah",
       "start": 0.0,
-      "end": 5.56,
-      "duration": 5.56
+      "end": 4.95,
+      "duration": 4.95
     },
     {
       "label": "ayah_1",
-      "start": 5.56,
-      "end": 6.81,
-      "duration": 1.25
+      "start": 4.95,
+      "end": 6.27,
+      "duration": 1.32
     },
     {
       "label": "ayah_2",
-      "start": 6.81,
-      "end": 8.76,
-      "duration": 1.95
+      "start": 6.27,
+      "end": 10.55,
+      "duration": 4.28
     },
     {
       "label": "ayah_3",
-      "start": 8.76,
-      "end": 13.8,
-      "duration": 5.04
+      "start": 10.55,
+      "end": 15.11,
+      "duration": 4.56
     },
     {
       "label": "ayah_4",
-      "start": 13.8,
-      "end": 18.84,
-      "duration": 5.04
+      "start": 15.11,
+      "end": 17.81,
+      "duration": 2.7
     },
     {
       "label": "ayah_5",
-      "start": 18.84,
-      "end": 19.84,
-      "duration": 1.0
+      "start": 17.81,
+      "end": 20.55,
+      "duration": 2.74
     },
     {
       "label": "ayah_6",
-      "start": 19.84,
-      "end": 24.36,
-      "duration": 4.52
+      "start": 20.55,
+      "end": 24.66,
+      "duration": 4.11
     },
     {
       "label": "ayah_7",
-      "start": 24.36,
-      "end": 28.56,
-      "duration": 4.2
+      "start": 24.66,
+      "end": 29.85,
+      "duration": 5.19
     },
     {
       "label": "ayah_8",
-      "start": 28.56,
-      "end": 33.67,
-      "duration": 5.11
+      "start": 29.85,
+      "end": 34.0,
+      "duration": 4.15
     },
     {
       "label": "ayah_9",
-      "start": 33.67,
+      "start": 34.0,
       "end": 41.39,
-      "duration": 7.72
+      "duration": 7.39
     },
     {
       "label": "ayah_10",
